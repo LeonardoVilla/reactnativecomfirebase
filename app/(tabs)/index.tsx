@@ -65,6 +65,15 @@ export default function HomeScreen() {
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
+        <Link href="/login">
+          <Link.Trigger>
+            <ThemedText type="subtitle">Firebase Login</ThemedText>
+          </Link.Trigger>
+        </Link>
+        <ThemedText>{`Abra esta tela para testar login com e-mail e senha.`}</ThemedText>
+      </ThemedView>
+
+      <ThemedView style={styles.stepContainer}>
         <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
         <ThemedText>
           {`When you're ready, run `}
